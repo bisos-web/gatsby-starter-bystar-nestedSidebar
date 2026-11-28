@@ -26,7 +26,7 @@ from bisos.capability import cba_seed
 cba_seed.setup(
     seedType="systemd",  # Extend using cba_sysd_seed.setup
     loader=None,
-    sbom=None,
+    sbom="reactPlus-sbom.pcs",   # self-contained: nvm and gatsby-cli
     assemble="/bisos/git/bxRepos/bisos-web/gatsby-starter-bystar-nestedSidebar/gatsbyBxSidebar-assemble.cs",
     materialize=None,
 )
